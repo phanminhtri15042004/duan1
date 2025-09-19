@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="login_sigup.css">
+</head>
+<body>
+    <div class="backtohome">
+        <a href="../../index.html">Back To Home</a>
+    </div>
+    <div class="container">
+        <div class="container-forms">
+            <div class="container-info">
+                <div class="info-item">
+                    <p>Hvae an account?</p>
+                    <button class="btn">Login</button>
+                </div>
+                <div class="info-item">
+                    <p>Don't have a account</p>
+                    <button class="btn">Sign Up</button>
+                </div>
+            </div>
+            <div class="container-form">
+                <form action="" class="form-item log-in">
+                    <h1>Login</h1>
+                    <input id="loginUsername" type="text" name="Username" placeholder="Username">
+                    <input id="loginPassword" type="password" name="Password" placeholder="Password">
+                    <div id="loginMessage"></div>
+                    <button class="btn" type="submit" onclick="login(event)">Login</button>
+                </form>
+                <form action="" class="form-item sign-up">
+                    <h1>Sign Up</h1>
+                    <input type="email" id="regEmail" placeholder="Email" name="Email">
+                    <input type="text" id="regFullname" placeholder="Fullname" name="Fullname">
+                    <input type="text" id="regUsername" name="Username" placeholder="Username">
+                    <input type="password" id="regPassword" name="Password" placeholder="Password">
+                    <div id="regMessage"></div>
+                    <button class="btn" type="submit" onclick="register(event)">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="login_signup.js"></script>
+</body>
+</html>

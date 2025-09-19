@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("../assets/images/bg-login-signup.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 100vh;
+    width: 100vw;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+.container{
+    background-color: rgba(255, 255, 255, 0.7);
+    color: black;
+    width: 40%;
+    height: auto;
+    position: absolute;
+    top: 10%;
+    left: 30%;
+    z-index: 2;
+    border-radius: 30px;
+    padding: 50px 70px;
+}
+
+.container h1{
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+form > input{
+    display: block;
+    width: 100%;
+    padding: 10px 5px;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid #0A97B0;
+    background-color: transparent;
+}
+form > input:focus{
+    outline: none;
+}
+form > label{
+    font-weight: bold;
+}
+.b-term{
+    margin-top: 20px;
+    color: #444;
+}
+.b-term a{
+    text-decoration: none;
+    color: #0A97B0 ;
+}
+.b-btn{
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
+.b-btn button{
+    background-color: #0A97B0;
+    border-radius: 20px;
+    border: 2px solid #0A97B0;
+    padding: 10px 30px;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: all .5s ease;
+}
+.b-btn button:hover{
+    background-color: #344c64;
+    border-color: #344c64;
+}
+
+.b-btn a{
+    background-color: transparent;
+    border-radius: 20px;
+    border: 2px solid #0A97B0;
+    padding: 10px 30px;
+    color: #0A97B0;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: all .5s ease;
+    text-decoration: none;
+}
+.b-btn a:hover{
+    background-color: #0A97B0;
+    color: white;
+}
+#req-message{
+    text-align: center;
+    margin-top: 30px;
+}
+@media screen and (max-width: 768px){
+    .container{
+        width: 90%;
+        top: 10%;
+        left: 5%;
+        padding: 10px 50px;
+    }
+    .b-btn{
+        flex-direction: column;
+    }
+}

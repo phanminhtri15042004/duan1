@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flim Chieu Rap</title>
+    <link rel="icon" href="assets/images/logo.jpg">
+    <!-- Swipercdn -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- fontawsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- bootstrapcdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+    <!-- Main__css -->
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="assets/images/logo.jpg" alt="logo">
+            Brand Movie
+        </div>
+        <nav class="nav">
+            <div class="nav-container">
+                <ul class="nav-links">
+                    <li><a href="#">Trang chủ</a></li>
+                    <li><a href="#">Truyền hình</a></li>
+                    <li><a href="#">Phim bộ</a></li>
+                    <li><a href="#">Anime</a></li>
+                    <li><a href="#">Chiếu rạp</a></li>
+                    <li class="dropdown">
+                        <a href="#">Xem thêm <i class="fa-solid fa-caret-down"></i> </a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Trực tiếp</a></li>
+                            <li><a href="#">Thể thao</a></li>
+                            <li><a href="#">Giải trí</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="icons">
+                    <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                    <div id="avatar-action-container">
+                        Đăng nhập
+                    </div>
+                </div>
+            </div>
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Carouselcdn -->
+    <section class="brandmovie-carousel container">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/images/carousel1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Once Piece</h3>
+                        <div class="caption-content">
+                            <a href="#">
+                                <i class="fa-solid fa-play"></i>
+                                Xem Ngay
+                            </a>
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/carousel2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Marvel</h3>
+                        <div class="caption-content">
+                            <a href="#">
+                                <i class="fa-solid fa-play"></i>
+                                Xem Ngay
+                            </a>
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/carousel3.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Conan</h3>
+                        <div class="caption-content">
+                            <a href="#">
+                                <i class="fa-solid fa-play"></i>
+                                Xem Ngay
+                            </a>
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="bg-carousel">
+
+        </div>
+    </section>
+
+    <!-- TrendingMovie -->
+    <section class="trending-movie">
+        <h2>Trending Movie</h2>
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper" id="trend-movie">
+                <!-- Slides -->
+                <!-- <a href="#" class="swiper-slide">
+                    <img src="assets/images/swiper6.jpeg" alt="swiper1">
+                    <p>Conan</p>
+                </a> -->
+            </div>
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+
+    <!-- PopularMovie -->
+    <section class="popular-movie container">
+        <h2>Popular Movie</h2>
+        <div id="popular-movie">
+            <!-- <a href="#" class="movie-cart">
+                <img src="assets/images/swiper6.jpeg" alt="film1">
+                <p>Conan</p>
+            </a> -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="assets/images/logo.jpg" alt="logo">
+            <h5>BrandMovie</h5>
+        </div>
+        <div class="copyright">
+            copyright &copy; MinhTri
+        </div>
+        <div class="contact">
+            Contact:
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+
+    <!-- Swipercdn -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Main__js -->
+    <script type="module" src="Js/main.js"></script>
+    <!-- bootstrapcdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

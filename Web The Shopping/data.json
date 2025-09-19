@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Chi oa oa",
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. A molestias, temporibus accusamus nobis assumenda magnam sed odio fugit iste cum sapiente consequuntur rem exercitationem praesentium. Dolores, accusamus. Asperiores, et veritatis!",
+        "price": 150000,
+        "img": "assets/images/2.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Cho Con",
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. A molestias, temporibus accusamus nobis assumenda magnam sed odio fugit iste cum sapiente consequuntur rem exercitationem praesentium. Dolores, accusamus. Asperiores, et veritatis!",
+        "price": 150000,
+        "img": "assets/images/5.jpg"
+    },
+    {
+        "id": 3,
+        "title": "Cho Co",
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. A molestias, temporibus accusamus nobis assumenda magnam sed odio fugit iste cum sapiente consequuntur rem exercitationem praesentium. Dolores, accusamus. Asperiores, et veritatis!",
+        "price": 150000,
+        "img": "assets/images/6.jpg"
+    },
+    {
+        "id": 4,
+        "title": "Cho Co",
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. A molestias, temporibus accusamus nobis assumenda magnam sed odio fugit iste cum sapiente consequuntur rem exercitationem praesentium. Dolores, accusamus. Asperiores, et veritatis!",
+        "price": 150000,
+        "img": "assets/images/4.jpg"
+    },
+    {
+        "id": 5,
+        "title": "Cho Co",
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. A molestias, temporibus accusamus nobis assumenda magnam sed odio fugit iste cum sapiente consequuntur rem exercitationem praesentium. Dolores, accusamus. Asperiores, et veritatis!",
+        "price": 150000,
+        "img": "assets/images/3.jpg"
+    },
+    {
+        "id": 6,
+        "title": "Cho Co",
+        "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. A molestias, temporibus accusamus nobis assumenda magnam sed odio fugit iste cum sapiente consequuntur rem exercitationem praesentium. Dolores, accusamus. Asperiores, et veritatis!",
+        "price": 150000,
+        "img": "assets/images/7.jpg"
+    }
+]
